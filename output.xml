@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.5 on win32)" generated="2026-07-08T23:46:30.691701" rpa="false" schemaversion="5">
+<suite id="s1" name="Appium" source="C:\Users\Liez\Documents\Resume Work\ttb\TTB Spark\appium.robot">
+<test id="s1-t1" name="Verify User Can Add A New Todo Item" line="15">
+<kw name="Open Application" owner="AppiumLibrary">
+<arg>${APPIUM_SERVER}</arg>
+<arg>platformName=${PLATFORM_NAME}</arg>
+<arg>appium:automationName=${AUTOMATION_NAME}</arg>
+<arg>appium:deviceName=${DEVICE_NAME}</arg>
+<arg>appium:appPackage=${APP_PACKAGE}</arg>
+<arg>appium:appActivity=${APP_ACTIVITY}</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="PASS" start="2026-07-08T23:46:31.041649" elapsed="6.038566"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-07-08T23:46:37.702628" level="INFO">criteria is com.avjindersinghsekhon.minimaltodo:id/addToDoItemFAB</msg>
+<arg>id=com.avjindersinghsekhon.minimaltodo:id/addToDoItemFAB</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-07-08T23:46:37.080941" elapsed="0.621794"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-07-08T23:46:37.704291" level="INFO">Clicking element 'id=com.avjindersinghsekhon.minimaltodo:id/addToDoItemFAB'.</msg>
+<msg time="2026-07-08T23:46:37.991342" level="INFO">criteria is com.avjindersinghsekhon.minimaltodo:id/addToDoItemFAB</msg>
+<arg>id=com.avjindersinghsekhon.minimaltodo:id/addToDoItemFAB</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-08T23:46:37.703085" elapsed="0.288423"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-07-08T23:46:40.178435" level="INFO">criteria is com.avjindersinghsekhon.minimaltodo:id/userToDoEditText
+criteria is com.avjindersinghsekhon.minimaltodo:id/userToDoEditText</msg>
+<arg>id=com.avjindersinghsekhon.minimaltodo:id/userToDoEditText</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-07-08T23:46:37.992030" elapsed="2.186502"/>
+</kw>
+<kw name="Input Text" owner="AppiumLibrary">
+<msg time="2026-07-08T23:46:40.179942" level="INFO">Typing text 'Test' into text field 'id=com.avjindersinghsekhon.minimaltodo:id/userToDoEditText'</msg>
+<msg time="2026-07-08T23:46:40.282999" level="INFO">criteria is com.avjindersinghsekhon.minimaltodo:id/userToDoEditText</msg>
+<arg>id=com.avjindersinghsekhon.minimaltodo:id/userToDoEditText</arg>
+<arg>Test</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-08T23:46:40.178783" elapsed="0.104341"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-07-08T23:46:40.284925" level="INFO">Clicking element 'id=com.avjindersinghsekhon.minimaltodo:id/makeToDoFloatingActionButton'.</msg>
+<msg time="2026-07-08T23:46:42.506299" level="INFO">criteria is com.avjindersinghsekhon.minimaltodo:id/makeToDoFloatingActionButton</msg>
+<arg>id=com.avjindersinghsekhon.minimaltodo:id/makeToDoFloatingActionButton</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-08T23:46:40.283455" elapsed="2.222955"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-07-08T23:46:43.333844" level="INFO">xpath criteria: //android.widget.TextView[@text='Test']</msg>
+<arg>xpath=//android.widget.TextView[@text='Test']</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-07-08T23:46:42.506771" elapsed="0.827153"/>
+</kw>
+<kw name="Element Should Be Visible" owner="AppiumLibrary">
+<msg time="2026-07-08T23:46:43.334262" level="WARN">Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.</msg>
+<msg time="2026-07-08T23:46:43.427420" level="INFO">xpath criteria: //android.widget.TextView[@text='Test']</msg>
+<arg>xpath=//android.widget.TextView[@text='Test']</arg>
+<doc>*DEPRECATED!!* Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-07-08T23:46:43.334216" elapsed="0.093306"/>
+</kw>
+<kw name="Close Application" owner="AppiumLibrary">
+<doc>Closes the current application and the webdriver session.</doc>
+<status status="PASS" start="2026-07-08T23:46:43.427782" elapsed="0.796578"/>
+</kw>
+<doc>Test adding a new task to the Minimal-Todo app</doc>
+<status status="PASS" start="2026-07-08T23:46:31.040671" elapsed="13.184286"/>
+</test>
+<test id="s1-t2" name="Verify User Can Add A New Todo Item with Remind Me" line="37">
+<kw name="Open Application" owner="AppiumLibrary">
+<arg>${APPIUM_SERVER}</arg>
+<arg>platformName=${PLATFORM_NAME}</arg>
+<arg>appium:automationName=${AUTOMATION_NAME}</arg>
+<arg>appium:deviceName=${DEVICE_NAME}</arg>
+<arg>appium:appPackage=${APP_PACKAGE}</arg>
+<arg>appium:appActivity=${APP_ACTIVITY}</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="PASS" start="2026-07-08T23:46:44.228678" elapsed="7.577326"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-07-08T23:46:52.401570" level="INFO">criteria is com.avjindersinghsekhon.minimaltodo:id/addToDoItemFAB</msg>
+<arg>id=com.avjindersinghsekhon.minimaltodo:id/addToDoItemFAB</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-07-08T23:46:51.806482" elapsed="0.595226"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-07-08T23:46:52.403741" level="INFO">Clicking element 'id=com.avjindersinghsekhon.minimaltodo:id/addToDoItemFAB'.</msg>
+<msg time="2026-07-08T23:46:52.696982" level="INFO">criteria is com.avjindersinghsekhon.minimaltodo:id/addToDoItemFAB</msg>
+<arg>id=com.avjindersinghsekhon.minimaltodo:id/addToDoItemFAB</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-08T23:46:52.402243" elapsed="0.294858"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-07-08T23:46:55.232368" level="INFO">criteria is com.avjindersinghsekhon.minimaltodo:id/userToDoEditText
+criteria is com.avjindersinghsekhon.minimaltodo:id/userToDoEditText</msg>
+<arg>id=com.avjindersinghsekhon.minimaltodo:id/userToDoEditText</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-07-08T23:46:52.697544" elapsed="2.535080"/>
+</kw>
+<kw name="Input Text" owner="AppiumLibrary">
+<msg time="2026-07-08T23:46:55.235274" level="INFO">Typing text 'Test Remind Me Today' into text field 'id=com.avjindersinghsekhon.minimaltodo:id/userToDoEditText'</msg>
+<msg time="2026-07-08T23:46:55.357836" level="INFO">criteria is com.avjindersinghsekhon.minimaltodo:id/userToDoEditText</msg>
+<arg>id=com.avjindersinghsekhon.minimaltodo:id/userToDoEditText</arg>
+<arg>Test Remind Me Today</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-08T23:46:55.233555" elapsed="0.124364"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-07-08T23:46:56.359152" level="INFO">criteria is com.avjindersinghsekhon.minimaltodo:id/toDoHasDateSwitchCompat</msg>
+<arg>id=com.avjindersinghsekhon.minimaltodo:id/toDoHasDateSwitchCompat</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-07-08T23:46:55.358239" elapsed="1.001043"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-07-08T23:46:56.361953" level="INFO">Clicking element 'id=com.avjindersinghsekhon.minimaltodo:id/toDoHasDateSwitchCompat'.</msg>
+<msg time="2026-07-08T23:46:57.342187" level="INFO">criteria is com.avjindersinghsekhon.minimaltodo:id/toDoHasDateSwitchCompat</msg>
+<arg>id=com.avjindersinghsekhon.minimaltodo:id/toDoHasDateSwitchCompat</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-08T23:46:56.359778" elapsed="0.982561"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-07-08T23:46:57.691919" level="INFO">criteria is com.avjindersinghsekhon.minimaltodo:id/newToDoDateTimeReminderTextView</msg>
+<arg>id=com.avjindersinghsekhon.minimaltodo:id/newToDoDateTimeReminderTextView</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-07-08T23:46:57.342756" elapsed="0.349267"/>
+</kw>
+<kw name="Get Text" owner="AppiumLibrary">
+<msg time="2026-07-08T23:46:57.864622" level="INFO">Element 'id=com.avjindersinghsekhon.minimaltodo:id/newToDoDateTimeReminderTextView' text is 'Reminder set for 9 Jul, 2026, 12:00 AM' </msg>
+<msg time="2026-07-08T23:46:57.864754" level="INFO">criteria is com.avjindersinghsekhon.minimaltodo:id/newToDoDateTimeReminderTextView</msg>
+<msg time="2026-07-08T23:46:57.864878" level="INFO">${remind_date} = Reminder set for 9 Jul, 2026, 12:00 AM</msg>
+<var>${remind_date}</var>
+<arg>id=com.avjindersinghsekhon.minimaltodo:id/newToDoDateTimeReminderTextView</arg>
+<doc>Returns the text of the element with the ``locator``.</doc>
+<status status="PASS" start="2026-07-08T23:46:57.692294" elapsed="0.172613"/>
+</kw>
+<kw name="Replace String" owner="String">
+<msg time="2026-07-08T23:46:57.866116" level="INFO">${remind_date} = 9 Jul, 2026, 12:00 AM</msg>
+<var>${remind_date}</var>
+<arg>${remind_date}</arg>
+<arg>Reminder set for${SPACE}</arg>
+<arg>${EMPTY}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2026-07-08T23:46:57.865418" elapsed="0.000730"/>
+</kw>
+<kw name="Convert Date" owner="DateTime">
+<msg time="2026-07-08T23:46:57.870676" level="INFO">${remind_date} = Jul 09, 2026  12:00 AM</msg>
+<var>${remind_date}</var>
+<arg>${remind_date}</arg>
+<arg>date_format=%d %b, %Y, %I:%M %p</arg>
+<arg>result_format=%b %d, %Y${SPACE} %I:%M %p</arg>
+<doc>Converts between supported `date formats`.</doc>
+<status status="PASS" start="2026-07-08T23:46:57.866466" elapsed="0.004253"/>
+</kw>
+<kw name="Replace String Using Regexp" owner="String">
+<msg time="2026-07-08T23:46:57.871596" level="INFO">${remind_date} = Jul 9, 2026  12:00 AM</msg>
+<var>${remind_date}</var>
+<arg>${remind_date}</arg>
+<arg>([A-Za-z]{3})\\s0</arg>
+<arg>\\1${SPACE}</arg>
+<doc>Replaces ``pattern`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2026-07-08T23:46:57.871017" elapsed="0.000662"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-07-08T23:46:57.874737" level="INFO">Clicking element 'id=com.avjindersinghsekhon.minimaltodo:id/makeToDoFloatingActionButton'.</msg>
+<msg time="2026-07-08T23:46:58.189464" level="INFO">criteria is com.avjindersinghsekhon.minimaltodo:id/makeToDoFloatingActionButton</msg>
+<arg>id=com.avjindersinghsekhon.minimaltodo:id/makeToDoFloatingActionButton</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-08T23:46:57.872129" elapsed="0.317484"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-07-08T23:46:59.866228" level="INFO">xpath criteria: //android.widget.TextView[@text='Test Remind Me Today']
+xpath criteria: //android.widget.TextView[@text='Test Remind Me Today']</msg>
+<arg>xpath=//android.widget.TextView[@text='Test Remind Me Today']</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-07-08T23:46:58.190211" elapsed="1.676110"/>
+</kw>
+<kw name="Element Should Be Visible" owner="AppiumLibrary">
+<msg time="2026-07-08T23:46:59.866644" level="WARN">Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.</msg>
+<msg time="2026-07-08T23:46:59.952068" level="INFO">xpath criteria: //android.widget.TextView[@text='Test Remind Me Today']</msg>
+<arg>xpath=//android.widget.TextView[@text='Test Remind Me Today']</arg>
+<doc>*DEPRECATED!!* Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-07-08T23:46:59.866606" elapsed="0.085556"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-07-08T23:47:00.040742" level="INFO">xpath criteria: //android.widget.TextView[contains(@text, "Jul 9, 2026  12:00 AM")]</msg>
+<arg>xpath=//android.widget.TextView[contains(@text, "${remind_date}")]</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-07-08T23:46:59.952450" elapsed="0.088383"/>
+</kw>
+<kw name="Element Should Be Visible" owner="AppiumLibrary">
+<msg time="2026-07-08T23:47:00.041134" level="WARN">Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.</msg>
+<msg time="2026-07-08T23:47:00.127621" level="INFO">xpath criteria: //android.widget.TextView[contains(@text, "Jul 9, 2026  12:00 AM")]</msg>
+<arg>xpath=//android.widget.TextView[contains(@text, "${remind_date}")]</arg>
+<doc>*DEPRECATED!!* Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-07-08T23:47:00.041102" elapsed="0.086856"/>
+</kw>
+<kw name="Close Application" owner="AppiumLibrary">
+<doc>Closes the current application and the webdriver session.</doc>
+<status status="PASS" start="2026-07-08T23:47:00.128872" elapsed="0.883234"/>
+</kw>
+<doc>Test adding a new task to the Minimal-Todo app with Remind Me</doc>
+<status status="PASS" start="2026-07-08T23:46:44.226490" elapsed="16.786004"/>
+</test>
+<test id="s1-t3" name="Verify User Can Delete A Todo Item" line="72">
+<kw name="Open Application" owner="AppiumLibrary">
+<arg>${APPIUM_SERVER}</arg>
+<arg>platformName=${PLATFORM_NAME}</arg>
+<arg>appium:automationName=${AUTOMATION_NAME}</arg>
+<arg>appium:deviceName=${DEVICE_NAME}</arg>
+<arg>appium:appPackage=${APP_PACKAGE}</arg>
+<arg>appium:appActivity=${APP_ACTIVITY}</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="PASS" start="2026-07-08T23:47:01.014025" elapsed="6.382075"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-07-08T23:47:07.995014" level="INFO">criteria is com.avjindersinghsekhon.minimaltodo:id/addToDoItemFAB</msg>
+<arg>id=com.avjindersinghsekhon.minimaltodo:id/addToDoItemFAB</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-07-08T23:47:07.396514" elapsed="0.598594"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-07-08T23:47:07.997555" level="INFO">Clicking element 'id=com.avjindersinghsekhon.minimaltodo:id/addToDoItemFAB'.</msg>
+<msg time="2026-07-08T23:47:08.264028" level="INFO">criteria is com.avjindersinghsekhon.minimaltodo:id/addToDoItemFAB</msg>
+<arg>id=com.avjindersinghsekhon.minimaltodo:id/addToDoItemFAB</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-08T23:47:07.995547" elapsed="0.268591"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-07-08T23:47:11.037186" level="INFO">criteria is com.avjindersinghsekhon.minimaltodo:id/userToDoEditText
+criteria is com.avjindersinghsekhon.minimaltodo:id/userToDoEditText</msg>
+<arg>id=com.avjindersinghsekhon.minimaltodo:id/userToDoEditText</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-07-08T23:47:08.264595" elapsed="2.772717"/>
+</kw>
+<kw name="Input Text" owner="AppiumLibrary">
+<msg time="2026-07-08T23:47:11.039486" level="INFO">Typing text 'Test' into text field 'id=com.avjindersinghsekhon.minimaltodo:id/userToDoEditText'</msg>
+<msg time="2026-07-08T23:47:11.162707" level="INFO">criteria is com.avjindersinghsekhon.minimaltodo:id/userToDoEditText</msg>
+<arg>id=com.avjindersinghsekhon.minimaltodo:id/userToDoEditText</arg>
+<arg>Test</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-08T23:47:11.037711" elapsed="0.125109"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-07-08T23:47:11.164269" level="INFO">Clicking element 'id=com.avjindersinghsekhon.minimaltodo:id/makeToDoFloatingActionButton'.</msg>
+<msg time="2026-07-08T23:47:13.164559" level="INFO">criteria is com.avjindersinghsekhon.minimaltodo:id/makeToDoFloatingActionButton</msg>
+<arg>id=com.avjindersinghsekhon.minimaltodo:id/makeToDoFloatingActionButton</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-08T23:47:11.163097" elapsed="2.001606"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-07-08T23:47:13.852518" level="INFO">xpath criteria: //android.widget.TextView[@text='Test']</msg>
+<arg>xpath=//android.widget.TextView[@text='Test']</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-07-08T23:47:13.165339" elapsed="0.687266"/>
+</kw>
+<kw name="Element Should Be Visible" owner="AppiumLibrary">
+<msg time="2026-07-08T23:47:13.852900" level="WARN">Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.</msg>
+<msg time="2026-07-08T23:47:13.949763" level="INFO">xpath criteria: //android.widget.TextView[@text='Test']</msg>
+<arg>xpath=//android.widget.TextView[@text='Test']</arg>
+<doc>*DEPRECATED!!* Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-07-08T23:47:13.852869" elapsed="0.096997"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-07-08T23:47:14.040734" level="INFO">xpath criteria: //android.widget.RelativeLayout</msg>
+<arg>xpath=//android.widget.RelativeLayout</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-07-08T23:47:13.950136" elapsed="0.090698"/>
+</kw>
+<kw name="Get Element Location" owner="AppiumLibrary">
+<msg time="2026-07-08T23:47:14.171584" level="INFO">Element 'xpath=//android.widget.RelativeLayout' location: {'x': 270, 'y': 280} </msg>
+<msg time="2026-07-08T23:47:14.171671" level="INFO">xpath criteria: //android.widget.RelativeLayout</msg>
+<msg time="2026-07-08T23:47:14.171759" level="INFO">${location} = {'x': 270, 'y': 280}</msg>
+<var>${location}</var>
+<arg>xpath=//android.widget.RelativeLayout</arg>
+<doc>Returns the location of the element with the ``locator``.</doc>
+<status status="PASS" start="2026-07-08T23:47:14.041160" elapsed="0.130622"/>
+</kw>
+<kw name="Get Element Size" owner="AppiumLibrary">
+<msg time="2026-07-08T23:47:14.274547" level="INFO">Element 'xpath=//android.widget.RelativeLayout' size: {'height': 224, 'width': 1170} </msg>
+<msg time="2026-07-08T23:47:14.274641" level="INFO">xpath criteria: //android.widget.RelativeLayout</msg>
+<msg time="2026-07-08T23:47:14.274737" level="INFO">${size} = {'height': 224, 'width': 1170}</msg>
+<var>${size}</var>
+<arg>xpath=//android.widget.RelativeLayout</arg>
+<doc>Returns the size of the element with the ``locator``.</doc>
+<status status="PASS" start="2026-07-08T23:47:14.172088" elapsed="0.102674"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-07-08T23:47:14.275650" level="INFO">${start_x} = 1323</msg>
+<var>${start_x}</var>
+<arg>int(${location}[x] + (${size}[width] * 0.9))</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-07-08T23:47:14.275022" elapsed="0.000658"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-07-08T23:47:14.276395" level="INFO">${end_x} = 387</msg>
+<var>${end_x}</var>
+<arg>int(${location}[x] + (${size}[width] * 0.1))</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-07-08T23:47:14.275899" elapsed="0.000525"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-07-08T23:47:14.277024" level="INFO">${y_center} = 392</msg>
+<var>${y_center}</var>
+<arg>int(${location}[y] + (${size}[height] * 0.5))</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-07-08T23:47:14.276641" elapsed="0.000409"/>
+</kw>
+<kw name="Swipe" owner="AppiumLibrary">
+<msg time="2026-07-08T23:47:14.277786" level="WARN">Keyword 'Swipe' will not support int in ms for 'duration' in the future. Use timedelta with units ('ms' or 's') instead.</msg>
+<arg>start_x=${start_x}</arg>
+<arg>start_y=${y_center}</arg>
+<arg>end_x=${end_x}</arg>
+<arg>end_y=${y_center}</arg>
+<arg>duration=1000</arg>
+<doc>Swipes from one point to another point, for an optional ``duration``.</doc>
+<status status="PASS" start="2026-07-08T23:47:14.277245" elapsed="3.050678"/>
+</kw>
+<kw name="Wait Until Page Does Not Contain Element" owner="AppiumLibrary">
+<msg time="2026-07-08T23:47:18.648756" level="INFO">xpath criteria: //android.widget.TextView[@text='Test']</msg>
+<arg>xpath=//android.widget.TextView[@text='Test']</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element specified by the ``locator`` disappears from the current page.</doc>
+<status status="PASS" start="2026-07-08T23:47:17.328369" elapsed="1.320477"/>
+</kw>
+<kw name="Page Should Not Contain Element" owner="AppiumLibrary">
+<msg time="2026-07-08T23:47:18.709645" level="INFO">Current page does not contain element 'xpath=//android.widget.TextView[@text='Test']'.</msg>
+<msg time="2026-07-08T23:47:18.709715" level="INFO">xpath criteria: //android.widget.TextView[@text='Test']</msg>
+<arg>xpath=//android.widget.TextView[@text='Test']</arg>
+<doc>Verifies that the current page does not contain the element with the ``locator``.</doc>
+<status status="PASS" start="2026-07-08T23:47:18.649137" elapsed="0.060618"/>
+</kw>
+<kw name="Close Application" owner="AppiumLibrary">
+<doc>Closes the current application and the webdriver session.</doc>
+<status status="PASS" start="2026-07-08T23:47:18.710024" elapsed="0.744961"/>
+</kw>
+<doc>Test Delete a task to the Minimal-Todo app</doc>
+<status status="PASS" start="2026-07-08T23:47:01.013221" elapsed="18.442142"/>
+</test>
+<status status="PASS" start="2026-07-08T23:46:30.702857" elapsed="48.753235"/>
+</suite>
+<statistics>
+<total>
+<stat pass="3" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Appium" id="s1" pass="3" fail="0" skip="0">Appium</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-07-08T23:46:43.334262" level="WARN">Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.</msg>
+<msg time="2026-07-08T23:46:59.866644" level="WARN">Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.</msg>
+<msg time="2026-07-08T23:47:00.041134" level="WARN">Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.</msg>
+<msg time="2026-07-08T23:47:13.852900" level="WARN">Keyword 'AppiumLibrary.Element Should Be Visible' is deprecated. Use `Expect Element` instead
+Verifies that the element identified by ``locator`` is visible.</msg>
+<msg time="2026-07-08T23:47:14.277786" level="WARN">Keyword 'Swipe' will not support int in ms for 'duration' in the future. Use timedelta with units ('ms' or 's') instead.</msg>
+</errors>
+</robot>
